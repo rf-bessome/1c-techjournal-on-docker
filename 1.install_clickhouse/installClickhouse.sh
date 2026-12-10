@@ -8,7 +8,7 @@ set -euo pipefail
 CH_DIR="/opt/clickhouse"
 CH_PASSWORD="logchecker"        # ← смените на свой пароль!
 LOG_DIR="/opt/1c-log-checker/deploy/docker"
-TZ_VALUE="ETC/GMT+6"
+TZ_VALUE="UTC"
 
 echo ">>> 1. Определяем уровень инструкций CPU"
 have() { grep -qm1 "$1" /proc/cpuinfo; }
